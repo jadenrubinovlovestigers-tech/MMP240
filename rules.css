@@ -1,0 +1,43 @@
+@font-face {
+    font-family:OutfitRegular ;
+    src: url(fonts/Outfit-Regular.woff2);
+}
+
+html 
+h1,h2,h3  {color:#F2865E;
+          background-color:beige;
+          font-family:OutfitRegular;
+          
+          font-weight:900;}
+
+
+h1 {font-size:2em;}
+
+body {
+    background-image: url('images/ferrari.background.jpg'); 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-color: #B6D5D9; 
+}
+li {font-size:1em;}
+li {font-family:OutfitRegular;}
+li::marker {
+  color: rgb(247, 247, 190);
+}
+
+.bodyindia {background-color:#F2865E}
+
+a:visited {color:rgb(247, 247, 190);}
+
+a:hover {background-color:#1e63ee}
+
+p {font-family:OutfitRegular;
+}
+.small {font-size:13.5px}
+
+#container {width:800px;
+          background-color:white;
+          margin:auto;
+          padding:10px;}
