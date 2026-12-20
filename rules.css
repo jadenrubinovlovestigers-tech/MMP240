@@ -1,43 +1,128 @@
 @font-face {
-    font-family:OutfitRegular ;
-    src: url(fonts/Outfit-Regular.woff2);
+    font-family: Orbitron;
+    src: url('fonts/Orbitron-Bold.ttf');
 }
 
-html 
-h1,h2,h3  {color:#F2865E;
-          background-color:beige;
-          font-family:OutfitRegular;
-          
-          font-weight:900;}
+@font-face {
+    font-family: SpaceGrotesk;
+    src: url('fonts/Space_Grotesk/static/SpaceGrotesk-Regular.ttf');
+}
 
-
-h1 {font-size:2em;}
+html {
+    font-size: 62.5%;
+}
 
 body {
-    background-image: url('images/ferrari.background.jpg'); 
+    background-image: url('images/background.jpg');
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
-    background-color: #B6D5D9; 
+    background-color: #151C3B;
+
+    font-family: SpaceGrotesk;
+    font-size: 1.6rem;
+    color: #FFFFFF;
 }
-li {font-size:1em;}
-li {font-family:OutfitRegular;}
+
+h1, h2, h3 {
+    font-family: Orbitron;
+}
+
+h1 {
+    color: #3F9ED1;
+    font-size: 3.5em;
+    text-align: center;
+}
+
+h2 {
+    color: #FFFFFF;
+    background-color: #3C1434;
+    text-decoration: underline;
+    font-size: 2.5rem;
+    padding: 8px;
+}
+
+h3 {
+    color: #FFFFFF;
+    background-color: #3C1434;
+    font-size: 2rem;
+    padding: 8px;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-style: dashed;
+    text-decoration-color: #FFFFFF;
+}
+
+p {
+    font-size: 1.6rem;
+    line-height: 1.7em;
+}
+
+li {
+    font-size: 1.7rem;
+}
+
 li::marker {
-  color: rgb(247, 247, 190);
+    color: #3F9ED1;
 }
 
-.bodyindia {background-color:#F2865E}
-
-a:visited {color:rgb(247, 247, 190);}
-
-a:hover {background-color:#1e63ee}
-
-p {font-family:OutfitRegular;
+li a:link, li a:visited {
+    color: #3F9ED1;
 }
-.small {font-size:13.5px}
 
-#container {width:800px;
-          background-color:white;
-          margin:auto;
-          padding:10px;}
+li a:hover {
+    color: #D98EDB;
+}
+
+nav {
+    background-color: #1C3D59;
+    text-align: center;
+    padding: 15px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 8px;
+    font-size: 1.8rem;
+}
+
+nav a:link, nav a:visited {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #FFFFFF;
+    background-color: #56183A;
+}
+
+.small {
+    font-size: 1.2rem;
+    text-align: center;
+    color: rgb(195, 96, 157);
+}
+
+#container {
+    width: 850px;
+    background-color: #151C3B;
+    margin: auto;
+    padding: 25px;
+}
+
+.center {
+    text-align: center;
+}
+
+.view {
+    background-color: #3F9ED1;
+    color: #3C1434;
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 4px 10px;
+}
